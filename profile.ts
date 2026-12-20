@@ -1,4 +1,4 @@
-export const profile = { name: 'Ulises Estrada', headline: 'Ingeniería Informática · Desarrollo de software', university: 'CUCEI · Universidad de Guadalajara', email: 'ulisesestradaceja@gmail.com', linkedin: 'www.linkedin.com/in/ulisesiestradac', github: 'https://github.com/Ulises-Estrada' };
+export const profile = { name: 'Ulises Estrada', headline: 'Ingeniería Informática · Desarrollo de software', university: 'CUCEI · Universidad de Guadalajara', email: 'ulisesestradaceja@gmail.com', linkedin: 'https://www.linkedin.com/in/ulisesiestradac/', github: 'https://github.com/Ulises-Estrada' };
 export const projects = [
 {title:'Ubaldo Show',category:'Plataformas web',description:'Ecosistema de entretenimiento y comunidad digital con funcionalidades personalizadas.',tags:['WordPress','BuddyPress','Cloudflare'],url:'https://ubaldoshow.com'},
 {title:'Ubaldo Shop',category:'Comercio electrónico',description:'Tienda online y gestión de procesos de compra y analítica digital.',tags:['WooCommerce','GA4'],url:'https://ubaldoshop.com'},
