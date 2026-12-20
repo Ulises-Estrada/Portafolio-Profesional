@@ -1,4 +1,4 @@
-# Portafolio profesional 1.0.0
+# Portafolio Profesional 1.0.0
 
 Proyecto Next.js + TypeScript + Tailwind CSS. Requiere Node.js 20.9 o superior y npm.
 
